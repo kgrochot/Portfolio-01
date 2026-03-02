@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Katarzynas Portfolio – SPA</title>
+    <style>
+        /* Grundlegendes Styling */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            background-color: #f9f9f9;
+        }
+
+        header,
+        footer {
+            background-color: #0077cc;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #333;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            justify-content: center;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background-color: #005fa3;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 50px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Über mich Bereich */
+        .profile-info {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 20px;
+        }
+
+        .profile-info div {
+            padding: 5px;
+        }
+
+        /* Projekt-Cards */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 15px;
+            background-color: #f2f2f2;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Kontaktformular */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input,
+        textarea {
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: none;
+            background-color: #0077cc;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #005fa3;
+        }
+
+        #github a {
+            color: #0077cc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #github a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .profile-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Katarzynas Portfolio</h1>
+        <nav aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#projekte">Projekte</a></li>
+                <li><a href="#github">GitHub</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home">
+            <h2>Startseite</h2>
+            <p>Willkommen auf meinem Portfolio! Hier zeige ich meine Projekte, Fähigkeiten und beruflichen Erfahrungen.</p>
+        </section>
+
+        <!-- Über mich -->
+        <section id="about">
+            <h2>Über mich</h2>
+            <div class="profile-info">
+                <div>
+                    <p><strong>Name:</strong> Katarzyna Grochot</p>
+                    <p><strong>Geburtsdatum:</strong> 03.10.1981</p>
+                    <p><strong>Geburtsort:</strong> Podłęże, Polen</p>
+                    <p><strong>Staatsangehörigkeit:</strong> polnisch, deutsch</p>
+                    <p><strong>Adresse:</strong> Lindenaustr. 20, 04600 Altenburg, Deutschland</p>
+                    <p><strong>Telefon:</strong> (+49) 1772183123</p>
+                    <p><strong>E-Mail:</strong> k.grochot@hotmail.com</p>
+                </div>
+                <div>
+                    <p>Informatikingenieurin mit Schwerpunkt Business-Anwendungsprogrammierung und mehrjähriger Erfahrung in der Entwicklung, Betreuung und technischen Verwaltung webbasierter Anwendungen.</p>
+                    <p>Fokus: nutzerorientierte, strukturierte und wartbare Weboberflächen, funktional, verständlich und zuverlässig.</p>
+                    <p>Zusätzlich bringe ich ein gutes Gespür für Design und Benutzerführung mit und setze Ideen mit dem Adobe-Paket präzise um.</p>
+                    <p>Ich arbeite gern im Team, schätze fachlichen Austausch und entwickle mich kontinuierlich weiter.</p>
+                    <p><strong>Skills & Tools:</strong> Adobe Creative Cloud (InDesign, Illustrator, Photoshop, XD, After Effects), WordPress & WooCommerce, HTML/CSS, React, SEO, Website-Sicherheit, Personalverwaltung (Personio, DATEV, SAP HCM), MS Office.</p>
+                    <p><strong>Sprachen:</strong> Polnisch (Muttersprache), Deutsch C2, Englisch B2</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projekte -->
+        <section id="projekte">
+            <h2>Meine Projekte</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Persönliche Portfolio-Seite</h3>
+                    <p>Technologien: HTML5, CSS3, JavaScript</p>
+                    <p>Jahr: 2026</p>
+                </div>
+                <div class="project-card">
+                    <h3>ToDo-Webapp</h3>
+                    <p>Technologien: HTML5, CSS3, TypeScript</p>
+                    <p>Jahr: 2026</p>
+                </div>
+                <div class="project-card">
+                    <h3>Mini-Dashboard</h3>
+                    <p>Technologien: React, CSS Grid, Flexbox</p>
+                    <p>Jahr: 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub -->
+        <section id="github">
+            <h2>GitHub‑Projekte</h2>
+            <div id="github-repos" class="projects-grid"></div>
+            <p>Weitere Code‑Beispiele auf <a href="https://github.com/kgrochot" target="_blank" rel="noopener noreferrer">meinem GitHub‑Profil</a>.</p>
+        </section>
+
+        <!-- Kontakt -->
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <form>
+                <fieldset>
+                    <legend>Kontaktformular</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Dein Name" required>
+
+                    <label for="email">E-Mail:</label>
+                    <input type="email" id="email" name="email" placeholder="Deine E-Mail" required>
+
+                    <label for="nachricht">Nachricht:</label>
+                    <textarea id="nachricht" name="nachricht" rows="6" placeholder="Deine Nachricht..." required></textarea>
+
+                    <button type="submit">Senden</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Katarzyna</p>
+    </footer>
+
+    <!-- GitHub API Script -->
+    <script>
+        const username = "kgrochot";
+        const container = document.getElementById("github-repos");
+
+        fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=10`)
+            .then(response => response.json())
+            .then(repos => {
+                repos.forEach(repo => {
+                    const card = document.createElement("div");
+                    card.className = "project-card";
+
+                    const repoLink = repo.private
+                        ? `<span>${repo.name} (Privates Repo – Demo auf Anfrage)</span>`
+                        : `<a href="${repo.html_url}" target="_blank" rel="noopener noreferrer">${repo.name}</a>`;
+
+                    card.innerHTML = `
+                        <h3>${repoLink}</h3>
+                        <p>${repo.description || "Keine Beschreibung verfügbar."}</p>
+                        <p><strong>Tech:</strong> ${repo.language || "Verschieden"}</p>
+                    `;
+                    container.appendChild(card);
+                });
+            })
+            .catch(error => {
+                console.error("Fehler beim Laden der Repos:", error);
+                container.innerHTML = "<p>GitHub-Repos konnten nicht geladen werden.</p>";
+            });
+    </script>
+
+</body>
+
+</html>
